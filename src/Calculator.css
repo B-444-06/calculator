@@ -1,0 +1,87 @@
+:root {
+  --bg: #1c1c1e;
+  --btn-dark: #333335;
+  --btn-fn: #636366;
+  --btn-op: #ff9f0a;
+  --btn-op-text: #fff;
+  --display-text: #fff;
+  --radius: 50%;
+  --gap: 12px;
+  --btn-size: 76px;
+}
+
+.calc {
+  background: var(--bg);
+  border-radius: 40px;
+  padding: 20px;
+  width: fit-content;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.6);
+  user-select: none;
+}
+
+.display {
+  text-align: right;
+  padding: 16px 8px 24px;
+  overflow: hidden;
+}
+
+.display span {
+  color: var(--display-text);
+  font-size: 64px;
+  font-weight: 300;
+  letter-spacing: -2px;
+  white-space: nowrap;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+
+.row {
+  display: flex;
+  gap: var(--gap);
+}
+
+.btn {
+  width: var(--btn-size);
+  height: var(--btn-size);
+  border-radius: var(--radius);
+  border: none;
+  font-size: 28px;
+  font-weight: 400;
+  cursor: pointer;
+  background: var(--btn-dark);
+  color: #fff;
+  transition: filter 0.1s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn:active {
+  filter: brightness(1.4);
+}
+
+.btn-fn {
+  background: var(--btn-fn);
+  color: #000;
+}
+
+.btn-op {
+  background: var(--btn-op);
+  color: var(--btn-op-text);
+}
+
+.btn-op-active {
+  background: #fff;
+  color: var(--btn-op);
+}
+
+.btn-zero {
+  width: calc(var(--btn-size) * 2 + var(--gap));
+  border-radius: calc(var(--btn-size) / 2);
+  justify-content: flex-start;
+  padding-left: 28px;
+}
